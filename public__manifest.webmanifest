@@ -1,0 +1,10 @@
+{
+  "name": "Xeque2",
+  "short_name": "Xeque2",
+  "description": "Xadrez completo, sem mensalidade, pelo preço de uma bala.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#10b981",
+  "lang": "pt-BR"
+}

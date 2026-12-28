@@ -1,0 +1,28 @@
+{
+  "single": "/stockfish/stockfish-19-lite-single.js",
+  "multi": "/stockfish/stockfish-19-lite.js",
+  "asm": "/stockfish/stockfish-19-asm.js",
+  "generatedAt": "2026-12-28T14:31:45.271Z",
+  "files": [
+    {
+      "name": "stockfish-19-lite-single.js",
+      "bytes": 28360
+    },
+    {
+      "name": "stockfish-19-lite-single.wasm",
+      "bytes": 1845971
+    },
+    {
+      "name": "stockfish-19-lite.js",
+      "bytes": 33556
+    },
+    {
+      "name": "stockfish-19-lite.wasm",
+      "bytes": 1697617
+    },
+    {
+      "name": "stockfish-19-asm.js",
+      "bytes": 3155722
+    }
+  ]
+}

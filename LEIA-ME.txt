@@ -1,0 +1,11 @@
+﻿Xeque2 — Cópia sem subpastas (flat)
+===================================
+
+Todos os arquivos do projeto foram salvos diretamente nesta pasta, sem subpastas.
+Os caminhos originais foram preservados no nome de cada arquivo usando "__" (ex.: src__app__page.tsx).
+
+Importante:
+- Para rodar o Next.js (npm run dev / npm run build), utilize o projeto original intacto em:
+  C:\Users\Henrique\.gemini\antigravity\scratch\xeque2
+- Ou restaure os arquivos substituindo "__" por "/" antes de rodar em outro lugar (e execute npm install).
+- O arquivo .env.local não foi incluído por segurança; use .env.example como modelo.

@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+/build
+
+# stockfish binaries copied on postinstall/build
+/public/stockfish/
+
+# env files
+.env
+.env*.local
+
+# debug & os
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
